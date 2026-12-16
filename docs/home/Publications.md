@@ -10,6 +10,16 @@ tags:
 
 ## 2026
 
+Wray, R. E., Schmidt, M., & Jones, S. J. (2026). [Developer-on-the-Loop:
+Engineering Cognitive Systems with Coding
+Agents.](https://hal.science/hal-05691375) *Advances in Cognitive Systems
+(ACS), Edinburgh, UK.*
+
+Schmidt, M., Teynor, A., & Meitinger, C. (2026). [Soar ROS: A ROS 2
+Integration of the Soar Cognitive Architecture with Performance Evaluation and
+Design Guidelines.](https://doi.org/10.5281/zenodo.22763140) *Paper presented
+at SOHOMA 2026, Cambridge, UK.*
+
 Jalali, Z. M., Nourbakhsh, A., & Motamed, S. (2026). A Neuro-Symbolic Framework for Face Recognition Using a SOAR-Based Cognitive Meta-Controller, Parameter-Efficient Fine-Tuning (PEFT), and Test-Time Adaptation (TTA). Iranian Journal of Operations Research, 17(2), 31–55.
 
 Laird, J. E., Lebiere, C., Rosenbloom, P. S., & Stocco, A. (2026). Unified, Comprehensive Metacognition within the Common Model of Cognition. Proceedings of the 19th Annual Conference on Artificial General Intelligence. In press.
