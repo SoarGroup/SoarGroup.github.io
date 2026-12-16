@@ -18,6 +18,9 @@ script file at the top level of the SoarSuite folder that will launch it.
 
 An introductory tutorial to the Soar debugger can be found at [this page](../../tutorials/IntroSoarDebugger/index.md).
 
+The [Java Debugger](../../development/debugger/JavaDebugger.md) page links to
+all tutorials, reference pages and FAQ entries about the debugger.
+
 ## Developers
 
 *   Douglas Pearson

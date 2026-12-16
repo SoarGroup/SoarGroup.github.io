@@ -267,6 +267,10 @@ nav:
   - Development:
       - development/index.md
       - Technical FAQ: development/SoarTechnicalFAQ.md
+      - Debugger:
+          - development/debugger/index.md
+          - Java Debugger: development/debugger/JavaDebugger.md
+          - VS Code Extension: development/debugger/VSCodeExtension.md
       - Robot Operating System (ROS):
           - ROS 1: development/BuildingSoarRos.md
           - ROS 2: https://github.com/THA-Embedded-Systems-Lab/soar_ros

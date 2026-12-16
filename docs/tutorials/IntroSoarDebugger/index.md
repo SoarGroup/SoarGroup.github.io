@@ -434,5 +434,6 @@ we have optimized the path for generating trace output).
 
 ## Related
 
+-   [Java Debugger overview](../../development/debugger/JavaDebugger.md)
 -   [Command line options](../../reference/CommandLineOptionsForDebuggerAndCLI.md)
 -   [Tutorial 1](../soar_tutorial/01.md)
